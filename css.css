@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d5f4e6;
+}
+
+.container {
+    width: 400px;
+    margin: 40px auto;
+    background: #80ced6;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+}
+
+.gender input {
+    width: auto;
+    margin-right: 5px;
+}
+
+.terms input {
+    width: auto;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+    hoever:#d5f4e6;
+}
